@@ -9,16 +9,43 @@
   min-width: 0;
   box-sizing: border-box;
 
-  padding: clamp(1.25rem, 2.5vw, 1rem);
+  padding: 1rem;
 
   border: 1px solid #E9E4EB;
   border-radius: clamp(1rem, 2vw, 1.25rem);
 
   color: $text-primary;
 
+  @include breakpoint(md) {
+    flex: 1 1 15rem;
+    min-width: min(100%, 15rem);
+    max-width: 20rem;
+  }
+
   &--featured {
     background-color: #FAF3FC;
     border-color: #7626A8;
+  }
+
+  &__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 3.5rem;
+    height: 3.5rem;
+
+    border-radius: 50%;
+    background-color: #F5ECFA;
+    color: #7626A8;
+
+    margin-bottom: 1.25rem;
+
+    svg {
+      width: 1.75rem;
+      height: 1.75rem;
+      stroke-width: 1.8;
+    }
   }
 
   &__tag {
@@ -57,7 +84,7 @@
 
   &__amount {
     font-family: $font-inter;
-    font-size: clamp(2.25rem, 4vw, 2.8rem);
+    font-size: clamp(1.25rem, 4vw, 2rem);
     font-weight: 900;
     color: #171719;
   }
