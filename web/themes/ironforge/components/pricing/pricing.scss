@@ -1,24 +1,13 @@
 @use "@/scss/abstracts" as *;
 
 .pricing {
-  display: block;
-  width: 100%;
-  background-color: $bg-primary;
-  padding: 8rem 2rem;
-  box-sizing: border-box;
-
-  @include breakpoint(lg) {
-    padding-left: 4rem;
-    padding-right: 4rem;
-  }
-
-  &__inner {
-    width: 100%;
-    max-width: 80rem;
-    margin: 0 auto;
-  }
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
 
   &__header-wrapper {
+    display: flex;
+    flex-direction: column;
     width: 100%;
   }
 
@@ -29,41 +18,35 @@
     gap: 1rem;
 
     &-line {
-      height: 1px;
-      width: 3rem;
+      height: 3px;
+      width: 2rem;
       flex-shrink: 0;
-      background-color: $pink;
+      background-color: #732eb8;
     }
 
     &-label {
-      font-size: 0.75rem;
+      font-family: $font-inter;
+      font-size: clamp(0.65rem, 1vw, 0.75rem);
+      font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.25em;
-      color: $pink;
+      letter-spacing: 0.2em;
+      color: $purple;
     }
   }
 
   &__title {
-    font-size: 2rem;
-    font-weight: 700;
-    color: $text-primary;
+    font-family: $font-inter;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 800;
     max-width: 32rem;
-    margin-bottom: 4rem;
-    line-height: 1.2;
-
-    @include breakpoint(md) {
-      font-size: 3rem;
-    }
+    margin-bottom: 0.75rem;
+    line-height: 0.95;
   }
 
   &__cards {
     display: flex;
-    flex-direction: column;
+    flex-wrap: wrap;
     width: 100%;
-    gap: 1.5rem;
-
-    @include breakpoint(lg) {
-      flex-direction: row;
-    }
+    gap: 1rem;
   }
 }

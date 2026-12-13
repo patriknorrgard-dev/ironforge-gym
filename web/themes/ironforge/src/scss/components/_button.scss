@@ -1,20 +1,19 @@
 @use "../abstracts" as *;
 
-$btn-padding: 1rem 2rem;
-$btn-letter-spacing: 0.05em;
-
 .button {
-  display: inline-block;
   width: 100%;
-  padding: $btn-padding;
+  padding: 1rem 1.5rem;
   text-transform: uppercase;
-  font-weight: 600;
-  letter-spacing: $btn-letter-spacing;
   text-decoration: none;
-  font-family: $font-family;
   transition: all 0.3s ease;
   cursor: pointer;
   text-align: center;
+  border-radius: 0.5rem;
+
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  line-height: 1.2;
 
   @include breakpoint(md) {
     width: auto;

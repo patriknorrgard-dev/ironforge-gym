@@ -4,7 +4,7 @@ status: true
 dependencies:
   config:
     - field.field.paragraph.pricing_card.field_description
-    - field.field.paragraph.pricing_card.field_features
+    - field.field.paragraph.pricing_card.field_icon
     - field.field.paragraph.pricing_card.field_link
     - field.field.paragraph.pricing_card.field_name
     - field.field.paragraph.pricing_card.field_popular
@@ -12,6 +12,7 @@ dependencies:
     - paragraphs.paragraphs_type.pricing_card
   module:
     - link
+    - ui_icons_field
 id: paragraph.pricing_card.default
 targetEntityType: paragraph
 bundle: pricing_card
@@ -25,13 +26,14 @@ content:
       rows: 5
       placeholder: ''
     third_party_settings: {  }
-  field_features:
-    type: string_textfield
-    weight: 4
+  field_icon:
+    type: icon_widget
+    weight: 6
     region: content
     settings:
-      size: 60
-      placeholder: ''
+      icon_selector: icon_picker
+      result_format: list
+      max_result: 24
     third_party_settings: {  }
   field_link:
     type: link_default

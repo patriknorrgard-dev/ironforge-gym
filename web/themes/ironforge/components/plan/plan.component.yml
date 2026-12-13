@@ -1,5 +1,5 @@
 name: Pricing plan card
-description: 'Pricing plan card with popular, name, price, description, features and link'
+description: 'Pricing plan card for section Pricing'
 props:
   type: object
   properties:
@@ -15,14 +15,12 @@ props:
     description: 
       type: string
       title: 'Description'
-    features: 
-      type: array
-      title: 'Features'
-      items:
-        type: string
     link_url: 
       type: string
       title: 'Link URL'
     link_title: 
       type: string
       title: 'Link Text'
+slots:
+  icon:
+    title: 'Icon'
