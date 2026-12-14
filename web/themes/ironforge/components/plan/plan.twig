@@ -18,12 +18,6 @@
     <p class="plan__description">{{ description }}</p>
   {% endif %}
 
-  {% if price %}
-    <p class="plan__price">
-      <span class="plan__amount">{{ price }}</span> kr/mån
-    </p>
-  {% endif %}
-
   {% if link_url and link_title %}
     <a href="{{ link_url }}" class="button button--primary"> 
       {{ link_title }}

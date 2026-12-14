@@ -8,9 +8,10 @@ dependencies:
     - field.field.paragraph.pricing_card.field_link
     - field.field.paragraph.pricing_card.field_name
     - field.field.paragraph.pricing_card.field_popular
-    - field.field.paragraph.pricing_card.field_price
+    - field.field.paragraph.pricing_card.field_pricing_options
     - paragraphs.paragraphs_type.pricing_card
   module:
+    - entity_reference_revisions
     - link
     - ui_icons_field
 id: paragraph.pricing_card.default
@@ -63,13 +64,13 @@ content:
     third_party_settings: {  }
     weight: 0
     region: content
-  field_price:
-    type: number_integer
-    label: hidden
+  field_pricing_options:
+    type: entity_reference_revisions_entity_view
+    label: above
     settings:
-      thousand_separator: ''
-      prefix_suffix: true
+      view_mode: default
+      link: ''
     third_party_settings: {  }
-    weight: 2
+    weight: 7
     region: content
 hidden: {  }

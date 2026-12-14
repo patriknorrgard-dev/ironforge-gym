@@ -1,14 +1,14 @@
-uuid: 04816599-dbc5-4d19-b755-ac393165f280
+uuid: 7ab0fd11-9e3c-4119-a349-7204824aee2d
 langcode: en
 status: true
 dependencies:
   config:
     - field.storage.paragraph.field_price
-    - paragraphs.paragraphs_type.pricing_card
-id: paragraph.pricing_card.field_price
+    - paragraphs.paragraphs_type.pricing_option
+id: paragraph.pricing_option.field_price
 field_name: field_price
 entity_type: paragraph
-bundle: pricing_card
+bundle: pricing_option
 label: Price
 description: ''
 required: false

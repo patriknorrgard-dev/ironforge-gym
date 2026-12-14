@@ -1,0 +1,55 @@
+uuid: 33ee067e-47de-4a9c-98bb-4b2842342de7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_pricing_options
+    - paragraphs.paragraphs_type.pricing_card
+    - paragraphs.paragraphs_type.pricing_option
+  module:
+    - entity_reference_revisions
+id: paragraph.pricing_card.field_pricing_options
+field_name: field_pricing_options
+entity_type: paragraph
+bundle: pricing_card
+label: 'Pricing options'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      pricing_option: pricing_option
+    negate: 0
+    target_bundles_drag_drop:
+      bullet_fact:
+        weight: 10
+        enabled: false
+      bullet_section:
+        weight: 11
+        enabled: false
+      exercise_section:
+        weight: 12
+        enabled: false
+      exercise_type:
+        weight: 13
+        enabled: false
+      pricing:
+        weight: 14
+        enabled: false
+      pricing_card:
+        weight: 15
+        enabled: false
+      pricing_option:
+        weight: 16
+        enabled: true
+      teaser:
+        weight: 17
+        enabled: false
+      teaser_card:
+        weight: 18
+        enabled: false
+field_type: entity_reference_revisions
