@@ -1,0 +1,14 @@
+name: Pricing option
+description: 'Pricing option for section Pricing'
+props:
+  type: object
+  properties:
+    title: 
+      type: string
+      title: 'Title'
+    description: 
+      type: string
+      title: 'Description'
+    price: 
+      type: integer
+      title: 'Price'
