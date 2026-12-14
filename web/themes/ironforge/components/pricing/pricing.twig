@@ -16,6 +16,12 @@
       <div class="pricing__cards">
         {{ cards }}
       </div>
+
+      {% if pricing_options %}
+        <div class="pricing__options">
+          {{ pricing_options }}
+        </div>
+      {% endif %}
     </section>
   </div>
 </div>
