@@ -17,11 +17,27 @@
         {{ cards }}
       </div>
 
-      {% if pricing_options %}
-        <div class="pricing__options">
-          {{ pricing_options }}
+      {% if plan_details %}
+        <div class="pricing__details">
+          {% for detail in plan_details %}
+            <div 
+              class="pricing__details-item {{ loop.first ? 'is-active' : '' }}" 
+              data-plan-id="{{ detail.id }}"
+            >
+              {% if detail.name %}
+                <h3 class="pricing__details-name">{{ detail.name }}</h3>
+              {% endif %}
+
+              {% if detail.description %}
+                <h3 class="pricing__details-description">{{ detail.description }}</h3>
+              {% endif %}
+              
+              {{ detail.prices }}
+            </div>
+          {% endfor %}
         </div>
       {% endif %}
+      
     </section>
   </div>
 </div>

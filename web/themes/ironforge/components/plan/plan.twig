@@ -1,4 +1,4 @@
-<article {{ attributes.addClass('plan', popular ? 'plan--featured') }}>
+<article{{ attributes.addClass('plan', popular ? 'plan--featured' : '').setAttribute('data-plan-id', id) }}>
 
   {% if popular %}
     <span class="plan__tag">Populärast</span>

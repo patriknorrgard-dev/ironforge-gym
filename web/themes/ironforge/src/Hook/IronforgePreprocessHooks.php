@@ -17,7 +17,12 @@ class IronforgePreprocessHooks {
 
     foreach ($paragraph->get('field_pricing_items')->referencedEntities() as $card) {
       if ($card->hasField('field_pricing_options')) {
-        $variables['pricing_options'][] = $card->get('field_pricing_options')->view('default');
+        $variables['plan_details'][] = [
+          'id' => $card->id(),
+          'name' => $card->get('field_name')->value,
+          'description' => $card->get('field_description')->value,
+          'prices' => $card->get('field_pricing_options')->view('default'),
+        ];
       }
     }
   }

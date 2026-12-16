@@ -9,6 +9,7 @@ vite-dev:
   dependencies:
     - core/drupal
     - core/drupalSettings
+    - core/once
 
 vite-prod:
   js:
@@ -17,3 +18,7 @@ vite-prod:
   css:
     theme:
       dist/main.css: {}
+  dependencies:
+    - core/drupal
+    - core/drupalSettings
+    - core/once

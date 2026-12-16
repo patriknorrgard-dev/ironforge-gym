@@ -1,5 +1,13 @@
 @use "@/scss/abstracts" as *;
 
+.pricing__details-item {
+  display: none;
+}
+
+.pricing__details-item.is-active {
+  display: block;
+}
+
 .pricing {
   display: flex;
   flex-direction: column;

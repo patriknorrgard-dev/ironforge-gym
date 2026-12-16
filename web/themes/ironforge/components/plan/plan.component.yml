@@ -3,6 +3,9 @@ description: 'Pricing plan card for section Pricing'
 props:
   type: object
   properties:
+    id:
+      type: [string, integer]
+      title: 'ID'
     popular: 
       type: boolean
       title: 'Popular'
