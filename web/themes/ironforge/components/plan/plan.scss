@@ -3,7 +3,6 @@
 .plan {
   position: relative;
   display: flex;
-  flex-direction: column;
 
   width: 100%;
   min-width: 0;
@@ -15,11 +14,19 @@
   border-radius: clamp(1rem, 2vw, 1.25rem);
 
   color: $text-primary;
+  align-items: center;
+
+  &:hover {
+    cursor: pointer;
+  }
+
+  &.is-active {
+    background: #F7F1FA;
+    border-color: #7626A8;
+  }
 
   @include breakpoint(md) {
     flex: 1 1 15rem;
-    min-width: min(100%, 15rem);
-    max-width: 20rem;
   }
 
   &__icon {
@@ -27,14 +34,12 @@
     align-items: center;
     justify-content: center;
 
-    width: 3.5rem;
-    height: 3.5rem;
+    width: 2.5rem;
+    height: 2.5rem;
 
     border-radius: 50%;
     background-color: #F5ECFA;
     color: #7626A8;
-
-    margin-bottom: 1.25rem;
 
     svg {
       width: 1.75rem;
@@ -48,7 +53,7 @@
     font-size: clamp(1.25rem, 2vw, 1.5rem);
     font-weight: 900;
     color: #171719;
-    padding: 0 0 0.5rem;
+    padding-left: 1rem;
   }
 
   &__price {
