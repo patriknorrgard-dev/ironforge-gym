@@ -1,9 +1,6 @@
 {% include 'ironforge:plan' with {
   id: paragraph.id(),
-  popular: paragraph.field_popular.value == '1',
   name: content.field_name,
   description: content.field_description,
-  link_url: content.field_link.0['#url'],
-  link_title: content.field_link.0['#title'],
   icon: content.field_icon
 } only %}
