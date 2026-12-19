@@ -57,4 +57,112 @@
     width: 100%;
     gap: 1rem;
   }
+
+  &__details {
+    padding: 1.25rem;
+    border: 1px solid #EAE6EC;
+    border-radius: 1rem;
+    box-shadow: 0 6px 24px rgba(23, 23, 25, 0.04);
+  }
+
+  &__details-body {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  &__details-item {
+    display: none;
+
+    &.is-active {
+      display: block;
+      flex: 1 1 65%;
+      min-width: 0;
+    }
+  }
+
+  &__details-name {
+    font-size: 1.75rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+  }
+
+  &__details-description {
+    color: #77717B;
+    margin-bottom: 1.75rem;
+  }
+
+  &__options-title {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+  }
+
+  &__included {
+    flex: 0 1 35%;
+    display: flex;
+    flex-direction: column;
+
+    padding-left: 1rem;
+    padding-top: 2rem;
+    border-top: 1px solid #EAE6EC;
+    min-height: 300px;
+  }
+
+  &__included-title {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #171719;
+    margin-bottom: 1.5rem;
+  }
+
+  &__included-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+
+  &__included-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #37313A;
+  }
+
+  &__included-icon {
+    flex: 0 0 1.25rem;
+    width: 1.25rem;
+    height: 1.25rem;
+    margin-top: 0.1rem;
+    color: #7626A8;
+  }
+
+  &__included-btn {
+    margin-top: auto;
+  }
+
+  @include breakpoint(lg) {
+    &__details {
+      padding: 2.5rem 3rem;
+    }
+
+    &__details-body {
+      flex-direction: row;
+      gap: 3rem;
+    }
+
+    &__included {
+      padding-left: 3.5rem;
+      padding-bottom: 1rem;
+      border-top: 0;
+      border-left: 1px solid #EAE6EC;
+    }
+  }
 }

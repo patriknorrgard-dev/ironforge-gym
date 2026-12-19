@@ -19,22 +19,59 @@
 
       {% if plan_details %}
         <div class="pricing__details">
-          {% for detail in plan_details %}
-            <div 
-              class="pricing__details-item {{ loop.first ? 'is-active' : '' }}" 
-              data-plan-id="{{ detail.id }}"
-            >
-              {% if detail.name %}
-                <h3 class="pricing__details-name">{{ detail.name }}</h3>
-              {% endif %}
+          <div class="pricing__details-body">
 
-              {% if detail.description %}
-                <h3 class="pricing__details-description">{{ detail.description }}</h3>
-              {% endif %}
-              
-              {{ detail.prices }}
+              {% for detail in plan_details %}
+                <div
+                  class="pricing__details-item {{ loop.first ? 'is-active' : '' }}"
+                  data-plan-id="{{ detail.id }}"
+                >
+                  {% if detail.name %}
+                    <h3 class="pricing__details-name">{{ detail.name }}</h3>
+                  {% endif %}
+
+                  {% if detail.description %}
+                    <p class="pricing__details-description">{{ detail.description }}</p>
+                  {% endif %}
+
+                  <h4 class="pricing__options-title">Välj betalningsalternativ</h4>
+
+                  {{ detail.prices }}
+                </div>
+              {% endfor %}
+
+            <div class="pricing__included">
+              <h3 class="pricing__included-title">Det här ingår</h3>
+
+              <ul class="pricing__included-list">
+                {% for item in included_features %}
+                  <li class="pricing__included-item">
+                    
+                    <svg
+                      class="pricing__included-icon"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                      aria-hidden="true"
+                      >
+                      <path
+                        d="M5 12.5L9.5 17L19 7"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+
+                    <span>{{ item }}</span>
+                  </li>
+                {% endfor %}
+              </ul>
+
+              <a href="#" class="button button--primary pricing__included-btn">teckna medlemsskap</a>
             </div>
-          {% endfor %}
+
+          </div>
         </div>
       {% endif %}
       

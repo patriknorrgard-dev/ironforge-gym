@@ -3,6 +3,7 @@ langcode: en
 status: true
 dependencies:
   config:
+    - field.field.paragraph.pricing.field_included_features
     - field.field.paragraph.pricing.field_intro
     - field.field.paragraph.pricing.field_label
     - field.field.paragraph.pricing.field_pricing_items
@@ -15,6 +16,14 @@ targetEntityType: paragraph
 bundle: pricing
 mode: default
 content:
+  field_included_features:
+    type: string_textfield
+    weight: 3
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
   field_intro:
     type: string_textarea
     weight: 2
@@ -33,7 +42,7 @@ content:
     third_party_settings: {  }
   field_pricing_items:
     type: paragraphs
-    weight: 3
+    weight: 5
     region: content
     settings:
       title: Paragraph

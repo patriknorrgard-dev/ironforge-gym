@@ -12,3 +12,8 @@ props:
     intro:
       type: string
       title: 'Intro'
+    included_features:
+      type: array
+      title: 'Included features'
+      items:
+        type: string
