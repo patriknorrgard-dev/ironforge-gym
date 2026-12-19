@@ -1,46 +1,9 @@
 @use "@/scss/abstracts" as *;
 
-.pricing__details-item {
-  display: none;
-}
-
-.pricing__details-item.is-active {
-  display: block;
-}
-
 .pricing {
   display: flex;
   flex-direction: column;
-  gap: 24px;
-
-  &__header-wrapper {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-  }
-
-  &__header {
-    margin-bottom: 1rem;
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-
-    &-line {
-      height: 3px;
-      width: 2rem;
-      flex-shrink: 0;
-      background-color: #732eb8;
-    }
-
-    &-label {
-      font-family: $font-inter;
-      font-size: clamp(0.65rem, 1vw, 0.75rem);
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.2em;
-      color: $purple;
-    }
-  }
+  gap: 1.5rem;
 
   &__title {
     font-family: $font-inter;
@@ -49,6 +12,10 @@
     max-width: 32rem;
     margin-bottom: 0.75rem;
     line-height: 0.95;
+  }
+
+  &__intro {
+    padding-bottom: 1.5rem;
   }
 
   &__cards {

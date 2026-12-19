@@ -1,21 +1,12 @@
-<div class="section">
+<section class="section">
   <div class="section--wide">
-    <section {{ attributes.addClass('pricing') }}>
-      <header class="pricing__header-wrapper">
-        <div class="pricing__header">
-          {% if label %}
-          <span class="pricing__header-line"></span>
-          <span class="pricing__header-label">{{ label }}</span>
-          {% endif %}  
-        </div>
-
+    <div {{ attributes.addClass('pricing') }}>
+      <header>
         <h2 class="pricing__title">{{ title }}</h2>
-        <p>{{ intro }}</p>
+        <p class="pricing__intro">{{ intro }}</p>
       </header>
 
-      <div class="pricing__cards">
-        {{ cards }}
-      </div>
+      <div class="pricing__cards">{{ cards }}</div>
 
       {% if plan_details %}
         <div class="pricing__details">
@@ -75,6 +66,6 @@
         </div>
       {% endif %}
       
-    </section>
+    </div>
   </div>
-</div>
+</section>

@@ -5,7 +5,6 @@ dependencies:
   config:
     - field.field.paragraph.pricing.field_included_features
     - field.field.paragraph.pricing.field_intro
-    - field.field.paragraph.pricing.field_label
     - field.field.paragraph.pricing.field_pricing_items
     - field.field.paragraph.pricing.field_title
     - paragraphs.paragraphs_type.pricing
@@ -31,15 +30,6 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: 3
-    region: content
-  field_label:
-    type: string
-    label: hidden
-    settings:
-      link_to_entity: false
-      link_rel: canonical
-    third_party_settings: {  }
-    weight: 0
     region: content
   field_pricing_items:
     type: entity_reference_revisions_entity_view

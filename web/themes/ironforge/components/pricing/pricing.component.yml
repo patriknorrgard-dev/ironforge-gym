@@ -1,11 +1,8 @@
 name: Pricing
-description: 'Pricing section with label, title and intro'
+description: 'Pricing section'
 props:
   type: object
   properties:
-    label: 
-      type: string
-      title: 'Label'
     title:
       type: string
       title: 'Title'
