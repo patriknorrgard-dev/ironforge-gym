@@ -14,7 +14,8 @@
     </svg>
   </span>
 
-  <span class="pricing-option__content">
+  <div class="pricing-option__body">
+    <span class="pricing-option__content">
     {% if title %}
       <span class="pricing-option__name">{{ title }}</span>
     {% endif %}
@@ -29,5 +30,7 @@
       {{ price }} kr/mån
     </span>
   {% endif %}
+  </div>
+  
 
 </label>

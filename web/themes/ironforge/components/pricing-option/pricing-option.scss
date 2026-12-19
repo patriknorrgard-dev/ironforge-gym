@@ -1,0 +1,85 @@
+.pricing-option {
+  position: relative;
+  display: flex;
+  gap: 1rem;
+
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+
+  border: 1px solid #EAE6EC;
+  border-radius: 0.85rem;
+  cursor: pointer;
+
+  &__input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+  }
+
+  &__indicator {
+    align-self: center;
+    color: #B9A8C3;
+
+    svg {
+      display: block;
+      width: 1.25rem;
+      height: 1.25rem;
+    }
+  }
+
+  &__check {
+    opacity: 0;
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  &__name {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #171719;
+  }
+
+  &__description {
+    font-size: 0.85rem;
+    color: #77717B;
+  }
+
+  &__price {
+    font-size: 1.1rem;
+    font-weight: 800;
+  }
+
+  &:has(input:checked) {
+    background: #F7F1FA;
+    border-color: #7626A8;
+
+    .pricing-option__indicator {
+      color: #7626A8;
+    }
+
+    .pricing-option__check {
+      opacity: 1;
+    }
+  }
+
+  &:has(input:focus-visible) {
+    outline: 2px solid #7626A8;
+    outline-offset: 3px;
+  }
+
+  @media (min-width: 40rem) {
+    padding: 1.15rem 1.25rem;
+  }
+}
