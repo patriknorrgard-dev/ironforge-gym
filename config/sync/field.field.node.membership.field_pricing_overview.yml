@@ -1,19 +1,18 @@
-uuid: f94d2932-337a-43f3-a471-d868668889b9
+uuid: cc6f7d53-60b7-4d84-a619-8e390861e651
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_sections
+    - field.storage.node.field_pricing_overview
     - node.type.membership
     - paragraphs.paragraphs_type.pricing
-    - paragraphs.paragraphs_type.teaser
   module:
     - entity_reference_revisions
-id: node.membership.field_sections
-field_name: field_sections
+id: node.membership.field_pricing_overview
+field_name: field_pricing_overview
 entity_type: node
 bundle: membership
-label: Sections
+label: 'Pricing overview'
 description: ''
 required: false
 translatable: false
@@ -23,7 +22,6 @@ settings:
   handler: 'default:paragraph'
   handler_settings:
     target_bundles:
-      teaser: teaser
       pricing: pricing
     negate: 0
     target_bundles_drag_drop:
@@ -43,12 +41,15 @@ settings:
         weight: 14
         enabled: true
       pricing_card:
-        weight: 9
+        weight: 15
+        enabled: false
+      pricing_option:
+        weight: 16
         enabled: false
       teaser:
-        weight: 3
-        enabled: true
+        weight: 17
+        enabled: false
       teaser_card:
-        weight: 4
+        weight: 18
         enabled: false
 field_type: entity_reference_revisions

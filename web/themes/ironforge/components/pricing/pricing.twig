@@ -1,21 +1,71 @@
-<div class="section">
+<section class="section">
   <div class="section--wide">
-    <section {{ attributes.addClass('pricing') }}>
-      <header class="pricing__header-wrapper">
-        <div class="pricing__header">
-          {% if label %}
-          <span class="pricing__header-line"></span>
-          <span class="pricing__header-label">{{ label }}</span>
-          {% endif %}  
-        </div>
-
+    <div {{ attributes.addClass('pricing') }}>
+      <header>
         <h2 class="pricing__title">{{ title }}</h2>
-        <p>{{ intro }}</p>
+        <p class="pricing__intro">{{ intro }}</p>
       </header>
 
-      <div class="pricing__cards">
-        {{ cards }}
-      </div>
-    </section>
+      <div class="pricing__cards">{{ cards }}</div>
+
+      {% if plan_details %}
+        <div class="pricing__details">
+          <div class="pricing__details-body">
+
+              {% for detail in plan_details %}
+                <div
+                  class="pricing__details-item {{ loop.first ? 'is-active' : '' }}"
+                  data-plan-id="{{ detail.id }}"
+                >
+                  {% if detail.name %}
+                    <h3 class="pricing__details-name">{{ detail.name }}</h3>
+                  {% endif %}
+
+                  {% if detail.description %}
+                    <p class="pricing__details-description">{{ detail.description }}</p>
+                  {% endif %}
+
+                  <h4 class="pricing__options-title">Välj betalningsalternativ</h4>
+
+                  {{ detail.prices }}
+                </div>
+              {% endfor %}
+
+            <div class="pricing__included">
+              <h3 class="pricing__included-title">Det här ingår</h3>
+
+              <ul class="pricing__included-list">
+                {% for item in included_features %}
+                  <li class="pricing__included-item">
+                    
+                    <svg
+                      class="pricing__included-icon"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                      aria-hidden="true"
+                      >
+                      <path
+                        d="M5 12.5L9.5 17L19 7"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+
+                    <span>{{ item }}</span>
+                  </li>
+                {% endfor %}
+              </ul>
+
+              <a href="#" class="button button--primary pricing__included-btn">teckna medlemsskap</a>
+            </div>
+
+          </div>
+        </div>
+      {% endif %}
+      
+    </div>
   </div>
-</div>
+</section>

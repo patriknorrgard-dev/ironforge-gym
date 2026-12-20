@@ -1,0 +1,6 @@
+{% include 'ironforge:pricing-option' with {
+  id: paragraph.id(),
+  title: content.field_title,
+  description: content.field_description,
+  price: content.field_price
+} only %}

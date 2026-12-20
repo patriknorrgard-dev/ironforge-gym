@@ -1,0 +1,21 @@
+uuid: 5925a9d4-6e28-46e8-9a68-c1065a419e70
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_included_features
+field_name: field_included_features
+entity_type: paragraph
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

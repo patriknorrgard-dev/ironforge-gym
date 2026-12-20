@@ -5,13 +5,11 @@ dependencies:
   config:
     - field.field.paragraph.pricing_card.field_description
     - field.field.paragraph.pricing_card.field_icon
-    - field.field.paragraph.pricing_card.field_link
     - field.field.paragraph.pricing_card.field_name
-    - field.field.paragraph.pricing_card.field_popular
-    - field.field.paragraph.pricing_card.field_price
+    - field.field.paragraph.pricing_card.field_pricing_options
     - paragraphs.paragraphs_type.pricing_card
   module:
-    - link
+    - entity_reference_revisions
     - ui_icons_field
 id: paragraph.pricing_card.default
 targetEntityType: paragraph
@@ -33,18 +31,6 @@ content:
     third_party_settings: {  }
     weight: 6
     region: content
-  field_link:
-    type: link
-    label: hidden
-    settings:
-      trim_length: 80
-      url_only: false
-      url_plain: false
-      rel: ''
-      target: ''
-    third_party_settings: {  }
-    weight: 5
-    region: content
   field_name:
     type: string
     label: hidden
@@ -53,23 +39,13 @@ content:
     third_party_settings: {  }
     weight: 1
     region: content
-  field_popular:
-    type: boolean
-    label: hidden
+  field_pricing_options:
+    type: entity_reference_revisions_entity_view
+    label: above
     settings:
-      format: default
-      format_custom_false: ''
-      format_custom_true: ''
+      view_mode: default
+      link: ''
     third_party_settings: {  }
-    weight: 0
-    region: content
-  field_price:
-    type: number_integer
-    label: hidden
-    settings:
-      thousand_separator: ''
-      prefix_suffix: true
-    third_party_settings: {  }
-    weight: 2
+    weight: 7
     region: content
 hidden: {  }

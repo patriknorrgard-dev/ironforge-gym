@@ -1,0 +1,36 @@
+<label class="pricing-option">
+
+  <input
+    class="pricing-option__input"
+    type="radio"
+    name="pricing_option"
+    value="{{ id }}"
+  >
+
+  <span class="pricing-option__indicator" aria-hidden="true">
+    <svg viewBox="0 0 20 20" fill="none">
+      <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/>
+      <circle class="pricing-option__check" cx="10" cy="10" r="4" fill="currentColor"/>
+    </svg>
+  </span>
+
+  <div class="pricing-option__body">
+    <span class="pricing-option__content">
+    {% if title %}
+      <span class="pricing-option__name">{{ title }}</span>
+    {% endif %}
+
+    {% if description %}
+      <span class="pricing-option__description">{{ description }}</span>
+    {% endif %}
+  </span>
+
+  {% if price %}
+    <span class="pricing-option__price">
+      {{ price }} kr/mån
+    </span>
+  {% endif %}
+  </div>
+  
+
+</label>

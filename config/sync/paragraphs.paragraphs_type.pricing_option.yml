@@ -1,0 +1,10 @@
+uuid: 800a2e75-dff6-4e93-892f-28c90f38defb
+langcode: en
+status: true
+dependencies: {  }
+id: pricing_option
+label: 'Pricing option'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

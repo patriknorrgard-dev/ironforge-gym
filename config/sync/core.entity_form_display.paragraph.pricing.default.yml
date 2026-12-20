@@ -3,18 +3,95 @@ langcode: en
 status: true
 dependencies:
   config:
+    - field.field.paragraph.pricing.field_included_features
     - field.field.paragraph.pricing.field_intro
-    - field.field.paragraph.pricing.field_label
     - field.field.paragraph.pricing.field_pricing_items
     - field.field.paragraph.pricing.field_title
     - paragraphs.paragraphs_type.pricing
   module:
+    - field_group
     - paragraphs
+third_party_settings:
+  field_group:
+    group_pricing_tabs:
+      children:
+        - group_intro
+        - group_pricing_cards
+        - group_included_features
+      label: 'Pricing Tabs'
+      region: content
+      parent_name: ''
+      weight: 20
+      format_type: tabs
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        label_as_html: false
+        direction: horizontal
+        width_breakpoint: 640
+    group_intro:
+      children:
+        - field_title
+        - field_intro
+      label: Intro
+      region: content
+      parent_name: group_pricing_tabs
+      weight: 20
+      format_type: tab
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        label_as_html: false
+        formatter: closed
+        description: ''
+        required_fields: true
+    group_pricing_cards:
+      children:
+        - field_pricing_items
+      label: 'Pricing Cards'
+      region: content
+      parent_name: group_pricing_tabs
+      weight: 20
+      format_type: tab
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        label_as_html: false
+        formatter: closed
+        description: ''
+        required_fields: true
+    group_included_features:
+      children:
+        - field_included_features
+      label: 'Included Features'
+      region: content
+      parent_name: group_pricing_tabs
+      weight: 20
+      format_type: tab
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        label_as_html: false
+        formatter: closed
+        description: ''
+        required_fields: true
 id: paragraph.pricing.default
 targetEntityType: paragraph
 bundle: pricing
 mode: default
 content:
+  field_included_features:
+    type: string_textfield
+    weight: 3
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
   field_intro:
     type: string_textarea
     weight: 2
@@ -23,17 +100,9 @@ content:
       rows: 5
       placeholder: ''
     third_party_settings: {  }
-  field_label:
-    type: string_textfield
-    weight: 0
-    region: content
-    settings:
-      size: 60
-      placeholder: ''
-    third_party_settings: {  }
   field_pricing_items:
     type: paragraphs
-    weight: 3
+    weight: 5
     region: content
     settings:
       title: Paragraph

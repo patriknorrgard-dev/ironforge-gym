@@ -1,9 +1,4 @@
-<article {{ attributes.addClass('plan', popular ? 'plan--featured') }}>
-
-  {% if popular %}
-    <span class="plan__tag">Populärast</span>
-  {% endif %}
-
+<article{{ attributes.addClass('plan').setAttribute('data-plan-id', id) }}>
   {% if icon %}
     <div class="plan__icon">
       {{ icon }}
@@ -13,21 +8,4 @@
   {% if name %}
     <p class="plan__name">{{ name }}</p>
   {% endif %}
-
-  {% if description %}
-    <p class="plan__description">{{ description }}</p>
-  {% endif %}
-
-  {% if price %}
-    <p class="plan__price">
-      <span class="plan__amount">{{ price }}</span> kr/mån
-    </p>
-  {% endif %}
-
-  {% if link_url and link_title %}
-    <a href="{{ link_url }}" class="button button--primary"> 
-      {{ link_title }}
-    </a>
-  {% endif %}
-
 </article>

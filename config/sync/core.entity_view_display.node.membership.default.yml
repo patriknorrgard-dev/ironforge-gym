@@ -10,7 +10,7 @@ dependencies:
     - field.field.node.membership.field_hero_link
     - field.field.node.membership.field_hero_variant
     - field.field.node.membership.field_preamble
-    - field.field.node.membership.field_sections
+    - field.field.node.membership.field_pricing_overview
     - node.type.membership
   module:
     - datetime
@@ -83,14 +83,14 @@ content:
     third_party_settings: {  }
     weight: 101
     region: content
-  field_sections:
+  field_pricing_overview:
     type: entity_reference_revisions_entity_view
-    label: hidden
+    label: above
     settings:
       view_mode: default
       link: ''
     third_party_settings: {  }
-    weight: 106
+    weight: 114
     region: content
   links:
     settings: {  }

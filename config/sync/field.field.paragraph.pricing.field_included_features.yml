@@ -1,15 +1,15 @@
-uuid: cbe0c4b0-abf9-458a-b8d4-531210289282
+uuid: 1c123a28-e512-49a4-b1e5-96e7c73e652f
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.paragraph.field_label
+    - field.storage.paragraph.field_included_features
     - paragraphs.paragraphs_type.pricing
-id: paragraph.pricing.field_label
-field_name: field_label
+id: paragraph.pricing.field_included_features
+field_name: field_included_features
 entity_type: paragraph
 bundle: pricing
-label: Label
+label: 'Included features'
 description: ''
 required: false
 translatable: false
