@@ -16,11 +16,11 @@ props:
       type: string
       title: 'Primary link URL'
     primary_link_title:
-      type: string
+      type: ['string', 'null']
       title: 'Primary link text'
     secondary_link_url:
       type: string
       title: 'Secondary link URL'
     secondary_link_title:
-      type: string
+      type: ['string', 'null']
       title: 'Secondary link Text'

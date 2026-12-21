@@ -13,10 +13,13 @@
 #}
 {# templates/menu.html.twig #}
 
-{% set component_items = items|map(item => {
-  title: item.title,
-  url: item.url,
-}) %}
+{% set component_items = [] %}
+{% for item in items %}
+  {% set component_items = component_items|merge([{
+    title: item.title,
+    url: item.url|render,
+  }]) %}
+{% endfor %}
 
 {% include 'ironforge:navigation' with {
   items: component_items

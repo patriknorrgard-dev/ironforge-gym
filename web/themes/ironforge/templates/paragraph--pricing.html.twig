@@ -1,6 +1,6 @@
 {% include 'ironforge:pricing' with {
-  title: paragraph.field_title.value,
-  intro: paragraph.field_intro.value,
+  title: content.field_title,
+  intro: content.field_intro,
   included_features: paragraph.field_included_features|map(feature => feature.value),
   cards: content.field_pricing_items,
   plan_details: plan_details
