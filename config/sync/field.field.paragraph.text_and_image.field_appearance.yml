@@ -1,0 +1,21 @@
+uuid: 01443441-8247-4a27-80ff-2dc17c6c13ea
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_appearance
+    - paragraphs.paragraphs_type.text_and_image
+  module:
+    - options
+id: paragraph.text_and_image.field_appearance
+field_name: field_appearance
+entity_type: paragraph
+bundle: text_and_image
+label: Appearance
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string
