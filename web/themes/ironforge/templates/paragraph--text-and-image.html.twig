@@ -1,0 +1,7 @@
+{% include 'ironforge:text-and-image' with {
+  appearance: paragraph.field_appearance.value,
+  image: content.field_image,
+  link_url: paragraph.field_link.0.url|render,
+  link_title: paragraph.field_link.0.title,
+	content: content.field_content
+} only %}

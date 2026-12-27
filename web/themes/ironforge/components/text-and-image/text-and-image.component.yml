@@ -1,0 +1,25 @@
+name: Text and Image
+description: 'Text and Image section'
+props:
+  type: object
+  properties:
+    appearance:
+      type: string
+      title: 'Appearance'
+      enum:
+        - plain
+        - box
+      default: plain
+    image:  
+      type: string
+      title: 'Image'
+    link_url:
+      type: string
+      title: 'Link URL'
+    link_title:
+      type: ['string', 'null']
+      title: 'Link text'
+slots:
+  content:
+    title: Content
+    description: Formatted text content
