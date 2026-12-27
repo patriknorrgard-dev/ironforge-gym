@@ -4,7 +4,6 @@ status: true
 dependencies:
   config:
     - field.field.node.membership.field_campaign_end_date
-    - field.field.node.membership.field_campaign_label
     - field.field.node.membership.field_campaign_offer
     - field.field.node.membership.field_hero_image
     - field.field.node.membership.field_hero_link
@@ -31,14 +30,6 @@ content:
       format_type: medium
     third_party_settings: {  }
     weight: 113
-    region: content
-  field_campaign_label:
-    type: string
-    label: hidden
-    settings:
-      link_to_entity: false
-    third_party_settings: {  }
-    weight: 107
     region: content
   field_campaign_offer:
     type: string

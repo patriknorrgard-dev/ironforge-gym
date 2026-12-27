@@ -7,11 +7,6 @@
   <div class="hero__inner">
     <div class="hero__content">
       
-      <div class="hero__badge">
-        <span class="hero__badge-line"></span>
-        <span class="hero__badge-text">Öppet dygnet runt · 365 dagar</span>
-      </div>
-
       {% if title %}
         <h1 class="hero__title">{{ title|nl2br }}</h1>
       {% endif %}
@@ -20,8 +15,8 @@
         <p class="hero__preamble">{{ preamble }}</p>
       {% endif %}
 
-      <div class="hero__actions button-group">
         {% if primary_link_url %}
+        <div class="hero__actions button-group">
           <a href="{{ primary_link_url }}" class="button button--primary">
             {{ primary_link_title }}
           </a>

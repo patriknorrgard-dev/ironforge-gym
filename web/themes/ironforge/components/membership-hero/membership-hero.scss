@@ -5,7 +5,6 @@
 
     .hero__title {
       font-size: clamp(2.75rem, 11vw, 4rem);
-      margin-bottom: 1rem;
 
       @include breakpoint(md) {
         font-size: clamp(3.5rem, 7vw, 5rem);
@@ -19,34 +18,10 @@
     .hero__preamble {
       max-width: 35rem;
     }
-
-    .hero__actions {
-      margin-top: 2rem;
-    }
-  }
-
-  &__campaign-label {
-    display: inline-block;
-    margin-bottom: 1.25rem;
-
-    font-size: 0.75rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.2em;
-    color: $amber;
-
-    opacity: 0;
-    animation: fadeIn 0.6s forwards 0.3s;
-
-    @include breakpoint(md) {
-      font-size: 0.85rem;
-      margin-bottom: 1.5rem;
-    }
   }
 
   &__campaign-offer {
     max-width: 38rem;
-    margin: 2rem 0 1.5rem;
 
     font-size: clamp(2.5rem, 10vw, 3.5rem);
     font-weight: 900;
@@ -61,7 +36,6 @@
 
     @include breakpoint(md) {
       font-size: clamp(3rem, 6vw, 4.5rem);
-      margin: 2.5rem 0 1.75rem;
     }
   }
 
@@ -71,7 +45,6 @@
     align-items: center;
     gap: 0.5rem;
 
-    margin-bottom: 1.5rem;
 
     font-size: 0.875rem;
     font-weight: 500;
