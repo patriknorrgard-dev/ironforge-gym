@@ -1,0 +1,23 @@
+<section class="section">
+  <div class="section--wide">
+    <div class="text-and-image{{ appearance == 'box' ? ' text-and-image--box' : '' }}">
+      <div class="text-and-image__content">
+        <div class="text-and-image__body">
+          {{ content }}
+        </div>
+
+        {% if link_url and link_title %}
+        <div class="button-group">
+          <a href="{{ link_url }}" class="button button--primary">
+            {{ link_title }}
+          </a>
+        </div>
+        {% endif %}
+      </div>
+      
+      <div class="text-and-image__image">
+        {{ image }}
+      </div>
+    </div>
+  </div>
+</section> 
