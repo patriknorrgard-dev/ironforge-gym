@@ -2,8 +2,6 @@
 
 .hero {
   position: relative;
-  min-height: 80vh;
-  min-height: 80svh;
   width: 100%;
   overflow: hidden;
   color: $white;
@@ -51,30 +49,24 @@
     max-width: 1640px;
     margin: 0 auto;
 
-    padding: 8rem 1rem 4rem;
-
-    @include breakpoint(md) {
-      padding: 8rem 2rem 7rem; 
-    }
+    padding: 6rem 1.25rem 1.25rem;
 
     @include breakpoint(lg) {
-      padding: 10rem 2.5rem 8rem;
-    }
-
-    @include breakpoint(xl) {
-      padding: 10rem 3rem 8rem;
+      padding: 8rem 2rem 4rem;
     }
   }
 
   &__content {
     max-width: 48rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
   }
 
   &__badge {
     display: flex;
     align-items: center;
     gap: 1rem;
-    margin-bottom: 1.5rem;
     opacity: 0;
     animation: fadeIn 0.6s forwards 0.3s;
 
@@ -97,7 +89,6 @@
     font-size: clamp(3rem, 10vw, 6rem);
     font-weight: 800;
     line-height: 0.95;
-    margin-bottom: 1.5rem;
     opacity: 0;
     transform: translateY(20px);
     animation: slideUp 0.8s ease-out forwards 0.5s;
@@ -107,7 +98,6 @@
     font-size: 1.125rem;
     line-height: 1.6;
     max-width: 28rem;
-    margin-bottom: 2.5rem;
     opacity: 0;
     animation: fadeIn 0.8s forwards 0.7s;
     color: rgba($white, 0.7);
