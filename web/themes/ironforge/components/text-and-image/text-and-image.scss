@@ -1,0 +1,96 @@
+@use "@/scss/abstracts" as *;
+
+.text-and-image {
+  display: flex;
+  flex-direction: column;
+  max-width: 90rem;
+  margin: 0 auto;
+  gap: 2rem;
+
+  &--box {
+    background-color: #F7F1FA;
+    padding: 1.75rem;
+    border-radius: 1.25rem;
+  }
+
+  @include breakpoint(lg) {
+    flex-direction: row;
+    gap: clamp(3rem, 5vw, 4rem);
+
+    &--box {
+      flex-direction: row-reverse;
+
+      .text-and-image__content,
+      .text-and-image__image {
+        flex: 1 1 0;
+      }
+    }
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-width: 0;
+
+    @include breakpoint(md) {
+      flex: 0 0 42%;
+    }
+  }
+
+  &__body {
+    h2 {
+      font-size: clamp(2rem, 2.5vw, 2.5rem);
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 1rem;
+    }
+
+    p {
+      font-size: 1.125rem;
+      line-height: 1.5;
+    }
+  }
+
+  .button-group {
+    margin-top: 2rem;
+
+    @include breakpoint(md) {
+      margin-top: 2.5rem;
+    }
+  }
+
+  &__image {
+    div {
+      width: 100%;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1.38;
+      object-fit: cover;
+      border-radius: 1rem;
+    }
+
+    @include breakpoint(md) {
+      flex: 1 1 0;
+      position: relative;
+      min-height: 20rem;
+      max-height: 36rem;
+
+      div {
+        position: absolute;
+        inset: 0;
+        height: 100%;
+      }
+
+      img {
+        position: absolute;
+        inset: 0;
+        height: 100%;
+        aspect-ratio: auto;
+      }
+    }
+  }
+}
