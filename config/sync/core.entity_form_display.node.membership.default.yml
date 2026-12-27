@@ -4,7 +4,6 @@ status: true
 dependencies:
   config:
     - field.field.node.membership.field_campaign_end_date
-    - field.field.node.membership.field_campaign_label
     - field.field.node.membership.field_campaign_offer
     - field.field.node.membership.field_hero_image
     - field.field.node.membership.field_hero_link
@@ -107,33 +106,6 @@ content:
             values_set: 1
             value: ''
             values: {  }
-            value_form:
-              -
-                value: campaign
-            effect: show
-            effect_options: {  }
-            selector: ''
-  field_campaign_label:
-    type: string_textfield
-    weight: 4
-    region: content
-    settings:
-      size: 60
-      placeholder: ''
-    third_party_settings:
-      conditional_fields:
-        af7d2f06-8633-4f13-8473-a56af84b594e:
-          entity_type: node
-          bundle: membership
-          dependee: field_hero_variant
-          settings:
-            state: visible
-            reset: false
-            condition: value
-            grouping: AND
-            values_set: 1
-            value: ''
-            values: campaign
             value_form:
               -
                 value: campaign

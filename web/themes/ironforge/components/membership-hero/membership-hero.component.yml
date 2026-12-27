@@ -28,9 +28,6 @@ props:
     campaign_offer:
       type: string
       title: 'Campaign offer'
-    campaign_label:
-      type: string
-      title: 'Campaign label'
     campaign_end_date:
       type: string
       format: date
