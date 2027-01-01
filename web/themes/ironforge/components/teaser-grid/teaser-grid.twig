@@ -1,20 +1,11 @@
 <section class="section">
   <div class="section--wide">
     <div {{ attributes.addClass('teaser-grid') }}>
-      <header class="teaser-grid__header-wrapper">
-        <div class="teaser-grid__header">
-          {% if label %}
-          <span class="teaser-grid__header-line"></span>
-          <span class="teaser-grid__header-label">{{ label }}</span>
-          {% endif %}
-        </div>
-        
-        {% if title %}
-          <h2 class="teaser-grid__title">{{ title }}</h2>
-        {% endif %}
-      </header>
+      {% if label %}
+        <h2 class="teaser-grid__heading">{{ label }}</h2>
+      {% endif %}
 
-      <div class="teaser-grid__primary-row">
+      <div class="teaser-grid__cards">
         {{ cards }}
       </div>
     </div>
